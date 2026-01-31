@@ -1,0 +1,10 @@
+<div class="departments-container">
+  <h2>Departments</h2>
+  <ul class="departments-list">
+    @for (department of departments$ | async; track department.department_id) {
+      <li>{{ department.department_name }}</li>
+    } @empty {
+      <li>No departments found.</li>
+    }
+  </ul>
+</div>

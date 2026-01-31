@@ -1,0 +1,42 @@
+  .departments-container {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+
+  .departments-container h2 {
+    color: white;
+    margin-top: 0;
+    font-size: 1.8rem;
+    text-align: center;
+  }
+
+  .departments-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .departments-list li {
+    background: white;
+    color: #333;
+    padding: 1rem 1.5rem;
+    margin: 0.5rem 0;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+  }
+
+  .departments-list li:hover {
+    transform: translateX(8px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+
+  .departments-list li:empty::before {
+    content: "No departments found.";
+    color: #999;
+    font-style: italic;
+  }
